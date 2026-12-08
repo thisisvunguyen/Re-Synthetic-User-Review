@@ -1,0 +1,3 @@
+interface:
+  display_name: "Synthetic User Review"
+  default_prompt: "Use $re-synthetic-user-review to review this real estate concept and deliver an editable Markdown report and landscape PDF: [paste the design link]."
