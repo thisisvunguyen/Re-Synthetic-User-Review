@@ -4,16 +4,12 @@ Find confusing steps in a real estate design before you build it. This Codex ski
 
 ## How a review works
 
-```mermaid
-flowchart TD
-    Design["Share a design"] --> People["The skill selects at least five personas"]
-    People --> Walkthrough["Walk through the design"]
-    Walkthrough --> Next["See what to improve and test"]
-```
+![Four illustrated steps: share a design, choose perspectives, try the steps, and get the review.](docs/images/review-flow.png)
 
-Share a prototype, screenshots, or a written description. You can name a user group, such as renters or private landlords. The skill selects at least five relevant personas from that group. If you leave the group open, it uses the design and your brief to identify the audience and select relevant profiles.
-
-You can give everyone the same task, such as asking for a viewing, or give them a goal and let them explore different paths.
+1. **Share a design.** Send a prototype, screenshots, or a written description.
+2. **Choose perspectives.** You can name a user group, such as renters or private landlords. The skill selects at least five relevant personas from that group. If you leave it open, the skill uses the design and your brief to find the right audience and profiles.
+3. **Try the steps.** Give everyone the same task or let them explore toward a goal. The skill records what helped, where people might get stuck, and what the design showed.
+4. **Get the review.** Use the PDF to share the findings and the editable notes to plan what to test with real people.
 
 ## What that looks like
 
