@@ -33,3 +33,7 @@ Open this repository as a Codex project and ask:
 > Use $re-synthetic-user-review to review this rental prototype. Can someone request a Saturday viewing and tell whether it was sent? [Paste your design link.]
 
 [Skill instructions](.agents/skills/re-synthetic-user-review/SKILL.md) · [Report template](.agents/skills/re-synthetic-user-review/references/review-template.md) · [PDF guide](.agents/skills/re-synthetic-user-review/references/pdf-delivery.md)
+
+## More context
+
+See the workflow, a rental enquiry walkthrough, and an example report on the [Synthetic User Review Miro board](https://miro.com/app/board/uXjVEIVi3zo=/). You’ll need access to the board in Miro.
