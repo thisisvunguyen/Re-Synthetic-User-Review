@@ -22,7 +22,7 @@ from reportlab.platypus import (
 )
 
 INK = "#172725"
-REPORT_HEADER = "Synthetic User Review"
+REPORT_HEADER = "SMG Real Estate - Synthetic User Review"
 TEAL = "#12605A"
 MUTED = "#4C5F59"
 LINE = "#D6DFDA"
@@ -35,6 +35,7 @@ PERSONA_ID = r"persona-[a-z0-9]+(?:-[a-z0-9]+)*"
 FINDING_ID = r"finding-f[0-9]+"
 SKILL_ROOT = Path(__file__).resolve().parents[1]
 TEMPLATE = SKILL_ROOT / "references" / "review-template.md"
+LOGO = SKILL_ROOT / "assets" / "brand" / "smg-logo.png"
 CURRENT_OPENING = ("Review at a glance", "What to change first", "What helped",
                    "Whose perspective we used", "Which steps we could check")
 CURRENT_CLOSING = ("Before the next prototype", "What was checked",
@@ -520,8 +521,6 @@ def review_layout(nodes, source, directory, archived):
     if not nodes or nodes[0].tag != "h1" or sum(node.tag == "h1" for node in nodes) != 1:
         raise ValueError("Start the report with one H1 title.")
     placeholders = set(re.findall(r"\[[^\[\]\n]+\]", TEMPLATE.read_text(encoding="utf-8")))
-    # These are reusable link labels in the template.
-    placeholders.difference_update({"[See the walkthrough]", "[Open the reviewed design]"})
     unfinished = placeholders.intersection(re.findall(r"\[[^\[\]\n]+\]", source))
     if unfinished:
         raise ValueError("Replace template prompts before delivery. First remaining prompt: "
@@ -624,6 +623,8 @@ def draw_frame(canvas, divider):
     right = PAGE_WIDTH - MARGIN
     canvas.setFillColor(colors.HexColor(BACKGROUND))
     canvas.rect(0, 0, PAGE_WIDTH, PAGE_HEIGHT, fill=1, stroke=0)
+    canvas.drawImage(str(LOGO), MARGIN, PAGE_HEIGHT - 56, width=112, height=25,
+                     preserveAspectRatio=True, anchor="w", mask="auto")
     canvas.setFillColor(colors.HexColor(MUTED))
     canvas.setFont("Demi", 10)
     canvas.drawRightString(right, PAGE_HEIGHT - 46, REPORT_HEADER)
@@ -631,7 +632,7 @@ def draw_frame(canvas, divider):
     page_rule(canvas, MARGIN, 503, right, 503)
     if divider is not None:
         page_rule(canvas, divider, TOP, divider, PAGE_HEIGHT - BOTTOM)
-    canvas.drawString(MARGIN, 15, "Simulated-user UX review")
+    canvas.drawString(MARGIN, 15, "Private SMG review")
     canvas.drawRightString(right, 15, f"{canvas.getPageNumber():02d}")
 
 
@@ -729,3 +730,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
