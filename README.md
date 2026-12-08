@@ -1,33 +1,33 @@
 # Synthetic User Review
 
-A Codex skill for reviewing real estate concepts before they are expensive to change. Walk through a rental enquiry, a listing form, or another marketplace flow with simulated users to surface confusing steps, missing states, and unclear messages. Use the review to decide what to change and what to test with real people.
+Find confusing steps in a real estate design before you build it. This Codex skill walks through your design from the point of view of different fictional people. It helps you decide what to improve and what to check with real users.
 
-## Start a review
+## How a review works
 
-Open this repository as a Codex project and invoke `$re-synthetic-user-review`. Share an accessible prototype, screenshots, or a spec. Add the audience, device, and starting point if they matter.
+```mermaid
+flowchart TD
+    Design["Share a design"] --> People["Choose five or more simulated users"]
+    People --> Walkthrough["Walk through the design"]
+    Walkthrough --> Next["See what to improve and test"]
+```
 
-- **Scripted.** Give people the same task. This is useful for comparing two concepts or checking a specific step.
-- **Free-roaming.** Give people a goal and let their situations guide which paths they explore. This is useful when you want to discover where different people start or stop.
+Share a prototype, screenshots, or a written description. You can give everyone the same task, such as asking for a viewing, or give them a goal and let them explore different paths.
 
-> Use $re-synthetic-user-review to review this mobile rental prototype. Start on the listing, ask for a Saturday viewing in the prototype, and check what the renter sees after sending.
+## What that looks like
 
-## What the review checks
+In a fictional rental prototype, sending a viewing request takes you back to the listing without a confirmation. A renter might wonder whether the request went through and send it again. In a usability test, you could ask real renters, “What do you think happened after you pressed Send?”
 
-The skill chooses at least five perspectives that fit the journey. It can work from fictional scenarios in your brief or persona materials you have permission to use. It records the steps it could inspect, where each journey stopped, and which reactions are hypotheses.
-
-In a fictional rental demo, sending a test enquiry returns to the listing without a confirmation. The visible result is the missing confirmation. The hypothesis is that a renter might resend the message. A follow-up with real renters can ask what they think happened and what they would do next.
+The missing confirmation is something you can see in the design. The possible reaction is something to check with real people.
 
 ## What you get
 
-| Deliverable | How to use it |
-| --- | --- |
-| Editable Markdown | Reuse prioritized findings, coverage, and follow-up questions in a design brief, spec, ticket, or research plan. |
-| 16:9 landscape PDF | Walk the team through the findings and any available screenshots using the same report. |
+- **A PDF to share** with the team, showing what worked, where people might get stuck, and which screens were checked.
+- **Editable notes** you can reuse in a ticket, a design brief, or a plan for testing with real users.
 
-Designers and researchers can compare where different perspectives encounter friction and refine the next usability task. Product managers can prioritize assumptions to validate. Engineers can check missing states, error handling, and recovery paths before implementation.
+## Try it in Codex
 
-## Evidence boundaries
+Open this repository as a Codex project and ask:
 
-Use simulated reactions as hypotheses. Validate preferences and behavior with real people, and use analytics or experiments to measure conversion and demand. Keep private research, screenshots, and prototype evidence in their approved environments.
+> Use $re-synthetic-user-review to review this rental prototype. Can someone request a Saturday viewing and tell whether it was sent? [Paste your design link.]
 
 [Skill instructions](.agents/skills/re-synthetic-user-review/SKILL.md) · [Report template](.agents/skills/re-synthetic-user-review/references/review-template.md) · [PDF guide](.agents/skills/re-synthetic-user-review/references/pdf-delivery.md)
