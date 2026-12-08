@@ -6,12 +6,14 @@ Find confusing steps in a real estate design before you build it. This Codex ski
 
 ```mermaid
 flowchart TD
-    Design["Share a design"] --> People["Choose five or more simulated users"]
+    Design["Share a design"] --> People["The skill selects at least five personas"]
     People --> Walkthrough["Walk through the design"]
     Walkthrough --> Next["See what to improve and test"]
 ```
 
-Share a prototype, screenshots, or a written description. You can give everyone the same task, such as asking for a viewing, or give them a goal and let them explore different paths.
+Share a prototype, screenshots, or a written description. You can name a user group, such as renters or private landlords. The skill selects at least five relevant personas from that group. If you leave the group open, it uses the design and your brief to identify the audience and select relevant profiles.
+
+You can give everyone the same task, such as asking for a viewing, or give them a goal and let them explore different paths.
 
 ## What that looks like
 
